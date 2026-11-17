@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "sourceName": "Whozghiar OpenGOAL Mods Hub",
-  "lastUpdated": "2026-10-23T15:22:51Z",
+  "lastUpdated": "2026-11-17T01:02:29Z",
   "mods": {
     "blue-krimzon-guard": {
       "displayName": "Blue Krimzon Guard",
@@ -287,6 +287,21 @@
       "websiteUrl": "https://github.com/whozghiar/jak3-multiplayer",
       "versions": [
         {
+          "version": "1.0.2",
+          "publishedDate": "2026-11-09T22:06:43Z",
+          "supportedGames": [
+            "jak3"
+          ],
+          "assets": {
+            "windows": "https://github.com/whozghiar/jak3-multiplayer/releases/download/multiplayer-v1.0.2/windows-multiplayer-v1.0.2.zip",
+            "linux": "https://github.com/whozghiar/jak3-multiplayer/releases/download/multiplayer-v1.0.2/linux-multiplayer-v1.0.2.zip"
+          },
+          "checksums": {
+            "windows": "46efd24da03ffcc9301a79fc4c4b95c80406f408c409efa4d92907792312d896",
+            "linux": "bd517898f40a0d4d2eff7f2b7fca0b6e171a2311e8f65b9a6c81e9b49df49db0"
+          }
+        },
+        {
           "version": "1.0.1",
           "publishedDate": "2026-10-16T14:28:03Z",
           "supportedGames": [
@@ -317,6 +332,40 @@
           }
         }
       ]
+    },
+    "battlefront": {
+      "displayName": "Jak 3: Battlefront",
+      "description": "Jak 3: Battlefront is an OpenGOAL mod inspired by Star Wars: Battlefront (2004).",
+      "authors": [
+        "whozghiar"
+      ],
+      "tags": [
+        "gameplay",
+        "custom-engine"
+      ],
+      "supportedGames": [
+        "jak3"
+      ],
+      "websiteUrl": "https://github.com/whozghiar/jak3-mod-battlefront",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishedDate": "2026-11-17T00:35:47Z",
+          "supportedGames": [
+            "jak3"
+          ],
+          "assets": {
+            "windows": "https://github.com/whozghiar/jak3-mod-battlefront/releases/download/battlefront-v1.0.0/windows-battlefront-v1.0.0.zip",
+            "linux": "https://github.com/whozghiar/jak3-mod-battlefront/releases/download/battlefront-v1.0.0/linux-battlefront-v1.0.0.zip"
+          },
+          "checksums": {
+            "windows": "58df765e630abcd11bb3299274e2422ae0f19e237e26edf5a41dd95541c98412",
+            "linux": "1076e0669efdf5f27504b62e12cf64b29a2bf9c89d94154758f5a4c056c294d1"
+          }
+        }
+      ],
+      "coverArtUrl": "https://raw.githubusercontent.com/whozghiar/jak3-mod-battlefront/main/docs/img/mod/mod_cover.png",
+      "thumbnailArtUrl": "https://raw.githubusercontent.com/whozghiar/jak3-mod-battlefront/main/docs/img/mod/mod_cover.png"
     },
     "transport-ag-alert": {
       "displayName": "KG-Transporter Alert",

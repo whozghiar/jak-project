@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "sourceName": "Whozghiar OpenGOAL Mods Hub",
-  "lastUpdated": "2026-11-17T01:02:29Z",
+  "lastUpdated": "2026-12-08T16:31:50Z",
   "mods": {
     "blue-krimzon-guard": {
       "displayName": "Blue Krimzon Guard",
@@ -87,6 +87,21 @@
       "websiteUrl": "https://github.com/whozghiar/jak3-mod-haven-city-breath-of-peace",
       "versions": [
         {
+          "version": "1.0.2",
+          "publishedDate": "2026-12-02T15:23:25Z",
+          "supportedGames": [
+            "jak3"
+          ],
+          "assets": {
+            "windows": "https://github.com/whozghiar/jak3-mod-haven-city-breath-of-peace/releases/download/haven-city-breath-of-peace-v1.0.2/windows-haven-city-breath-of-peace-v1.0.2.zip",
+            "linux": "https://github.com/whozghiar/jak3-mod-haven-city-breath-of-peace/releases/download/haven-city-breath-of-peace-v1.0.2/linux-haven-city-breath-of-peace-v1.0.2.zip"
+          },
+          "checksums": {
+            "windows": "3823463a51a352555c9ad07a48d088663387bf2f3ac9a345132980a0b608ba00",
+            "linux": "e07bfa75f0ab2a355503f735f5803045920fc0bb14e28351b4ef7706c46ff924"
+          }
+        },
+        {
           "version": "1.0.1",
           "publishedDate": "2026-10-09T18:46:04Z",
           "supportedGames": [
@@ -135,6 +150,21 @@
       ],
       "websiteUrl": "https://github.com/whozghiar/jak3-mod-haven-city-new-dawn",
       "versions": [
+        {
+          "version": "1.1.0",
+          "publishedDate": "2026-12-02T15:18:41Z",
+          "supportedGames": [
+            "jak3"
+          ],
+          "assets": {
+            "windows": "https://github.com/whozghiar/jak3-mod-haven-city-new-dawn/releases/download/haven-city-new-dawn-v1.1.0/windows-haven-city-new-dawn-v1.1.0.zip",
+            "linux": "https://github.com/whozghiar/jak3-mod-haven-city-new-dawn/releases/download/haven-city-new-dawn-v1.1.0/linux-haven-city-new-dawn-v1.1.0.zip"
+          },
+          "checksums": {
+            "windows": "e61fd3889c2a8e334962ce4c60fa28cd2129f692d2379c529d01227f5b3816cf",
+            "linux": "3b7d68218116f297a3ba1e50387e82c6ec7f347395958ee477bc712b6627b086"
+          }
+        },
         {
           "version": "1.0.1",
           "publishedDate": "2026-10-09T13:44:36Z",
@@ -218,6 +248,21 @@
       ],
       "websiteUrl": "https://github.com/whozghiar/jak2-mod-haven-city-rebellion",
       "versions": [
+        {
+          "version": "1.1.0",
+          "publishedDate": "2026-12-02T15:23:38Z",
+          "supportedGames": [
+            "jak2"
+          ],
+          "assets": {
+            "windows": "https://github.com/whozghiar/jak2-mod-haven-city-rebellion/releases/download/haven-city-rebellion-v1.1.0/windows-haven-city-rebellion-v1.1.0.zip",
+            "linux": "https://github.com/whozghiar/jak2-mod-haven-city-rebellion/releases/download/haven-city-rebellion-v1.1.0/linux-haven-city-rebellion-v1.1.0.zip"
+          },
+          "checksums": {
+            "windows": "f580bebbe63433b07e7425cf366171aa321769322f499d78845aedf14c30b9a7",
+            "linux": "99ec514a9b50da7a777d8a67200c1de1e938852abb43f0e350a379913dd2c6ee"
+          }
+        },
         {
           "version": "1.0.0",
           "publishedDate": "2026-10-02T22:50:45Z",
@@ -335,7 +380,7 @@
     },
     "battlefront": {
       "displayName": "Jak 3: Battlefront",
-      "description": "Jak 3: Battlefront is an OpenGOAL mod inspired by Star Wars: Battlefront (2004).",
+      "description": "Jak 3: Battlefront is an OpenGOAL mod inspired by Star Wars: Battlefront (2004). Requires Jak 2, Jak 3 and Jak TPL.",
       "authors": [
         "whozghiar"
       ],
@@ -348,6 +393,21 @@
       ],
       "websiteUrl": "https://github.com/whozghiar/jak3-mod-battlefront",
       "versions": [
+        {
+          "version": "1.1.0",
+          "publishedDate": "2026-12-08T16:28:55Z",
+          "supportedGames": [
+            "jak3"
+          ],
+          "assets": {
+            "windows": "https://github.com/whozghiar/jak3-mod-battlefront/releases/download/battlefront-v1.1.0/windows-battlefront-v1.1.0.zip",
+            "linux": "https://github.com/whozghiar/jak3-mod-battlefront/releases/download/battlefront-v1.1.0/linux-battlefront-v1.1.0.zip"
+          },
+          "checksums": {
+            "windows": "f9b7734e85ddeddbdddae2019488edbc3fd508a25f20586fcfd8d242380b628c",
+            "linux": "415ab926626f8f13967975822c050ed9ee800cb279c58fc5211d87bb4a2aad71"
+          }
+        },
         {
           "version": "1.0.0",
           "publishedDate": "2026-11-17T00:35:47Z",
@@ -502,6 +562,38 @@
       ],
       "coverArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-paddywagon-traffic/main/docs/img/mod/mod_cover.png",
       "thumbnailArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-paddywagon-traffic/main/docs/img/mod/mod_cover.png"
+    },
+    "praxis-kg-invasion": {
+      "displayName": "Praxis KG Invasion",
+      "description": "Jak 2's Krimzon Guard invades Jak 3's Haven City and fights the Freedom League street by street.",
+      "authors": [
+        "whozghiar"
+      ],
+      "tags": [
+        "gameplay",
+        "custom-engine"
+      ],
+      "supportedGames": [
+        "jak3"
+      ],
+      "websiteUrl": "https://github.com/whozghiar/jak3-mod-praxis-kg-invasion",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishedDate": "2026-12-02T15:23:57Z",
+          "supportedGames": [
+            "jak3"
+          ],
+          "assets": {
+            "windows": "https://github.com/whozghiar/jak3-mod-praxis-kg-invasion/releases/download/praxis-kg-invasion-v1.0.0/windows-praxis-kg-invasion-v1.0.0.zip",
+            "linux": "https://github.com/whozghiar/jak3-mod-praxis-kg-invasion/releases/download/praxis-kg-invasion-v1.0.0/linux-praxis-kg-invasion-v1.0.0.zip"
+          },
+          "checksums": {
+            "windows": "4ef3b5b7075af26f083dceb8357118bb23f621340a746db83fa15eaea0213083",
+            "linux": "b65b34307b22c5c232425d457283243a0eaa072210c49bfdf5411c9d50948fc8"
+          }
+        }
+      ]
     }
   },
   "texturePacks": {
@@ -516,33 +608,33 @@
         "retexture",
         "hd",
         "blue-krimzon-guard",
-        "haven-city-rebellion",
-        "peaceful-haven-city"
+        "peaceful-haven-city",
+        "haven-city-rebellion"
       ],
       "supportedGames": [
         "jak2"
       ],
-      "websiteUrl": "https://github.com/whozghiar/jak2-mod-peaceful-haven-city",
-      "coverArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-peaceful-haven-city/main/docs/img/mod/mod_cover.png",
-      "thumbnailArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-peaceful-haven-city/main/docs/img/mod/mod_cover.png",
+      "websiteUrl": "https://github.com/whozghiar/jak2-mod-haven-city-rebellion",
+      "coverArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-haven-city-rebellion/main/docs/img/mod/mod_cover.png",
+      "thumbnailArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-haven-city-rebellion/main/docs/img/mod/mod_cover.png",
       "versions": [
         {
           "version": "1.0.0",
-          "publishedDate": "2026-10-02T22:53:18Z",
+          "publishedDate": "2026-12-02T15:23:38Z",
           "supportedGames": [
             "jak2"
           ],
           "assets": {
-            "windows": "https://github.com/whozghiar/jak2-mod-peaceful-haven-city/releases/download/peaceful-haven-city-v1.0.0/blue-kg-vehicles-textures-v1.0.0.zip",
-            "linux": "https://github.com/whozghiar/jak2-mod-peaceful-haven-city/releases/download/peaceful-haven-city-v1.0.0/blue-kg-vehicles-textures-v1.0.0.zip",
-            "jak2": "https://github.com/whozghiar/jak2-mod-peaceful-haven-city/releases/download/peaceful-haven-city-v1.0.0/blue-kg-vehicles-textures-v1.0.0.zip"
+            "windows": "https://github.com/whozghiar/jak2-mod-haven-city-rebellion/releases/download/haven-city-rebellion-v1.1.0/blue-kg-vehicles-textures-v1.0.0.zip",
+            "linux": "https://github.com/whozghiar/jak2-mod-haven-city-rebellion/releases/download/haven-city-rebellion-v1.1.0/blue-kg-vehicles-textures-v1.0.0.zip",
+            "jak2": "https://github.com/whozghiar/jak2-mod-haven-city-rebellion/releases/download/haven-city-rebellion-v1.1.0/blue-kg-vehicles-textures-v1.0.0.zip"
           }
         }
       ]
     },
     "haven-city-new-dawn-textures": {
       "displayName": "Haven City: New Dawn Textures",
-      "description": "The texture pack of Haven City: New Dawn: Jak 2's Haven City rebuilt in Jak 3 (signs, fortress walls, guard turrets and bikes, the Hellcat, the Baron's blue logo...).",
+      "description": "The texture pack of Haven City: New Dawn: Jak 2's Haven City rebuilt in Jak 3 (signs, fortress walls, guard turrets and bikes, the Hellcat, the Baron's blue logo...), and the red and blue versions of the turret, transport, guard bike and Hellcat.",
       "authors": [
         "whozghiar"
       ],
@@ -562,15 +654,27 @@
       "thumbnailArtUrl": "https://raw.githubusercontent.com/whozghiar/jak3-mod-haven-city-new-dawn/main/docs/img/mod/mod_cover.png",
       "versions": [
         {
-          "version": "1.0.0",
-          "publishedDate": "2026-10-09T13:44:36Z",
+          "version": "1.1.0",
+          "publishedDate": "2026-12-02T15:18:41Z",
           "supportedGames": [
             "jak3"
           ],
           "assets": {
-            "windows": "https://github.com/whozghiar/jak3-mod-haven-city-new-dawn/releases/download/haven-city-new-dawn-v1.0.1/haven-city-new-dawn-textures-v1.0.0.zip",
-            "linux": "https://github.com/whozghiar/jak3-mod-haven-city-new-dawn/releases/download/haven-city-new-dawn-v1.0.1/haven-city-new-dawn-textures-v1.0.0.zip",
-            "jak3": "https://github.com/whozghiar/jak3-mod-haven-city-new-dawn/releases/download/haven-city-new-dawn-v1.0.1/haven-city-new-dawn-textures-v1.0.0.zip"
+            "windows": "https://github.com/whozghiar/jak3-mod-haven-city-new-dawn/releases/download/haven-city-new-dawn-v1.1.0/haven-city-new-dawn-textures-v1.1.0.zip",
+            "linux": "https://github.com/whozghiar/jak3-mod-haven-city-new-dawn/releases/download/haven-city-new-dawn-v1.1.0/haven-city-new-dawn-textures-v1.1.0.zip",
+            "jak3": "https://github.com/whozghiar/jak3-mod-haven-city-new-dawn/releases/download/haven-city-new-dawn-v1.1.0/haven-city-new-dawn-textures-v1.1.0.zip"
+          }
+        },
+        {
+          "version": "1.0.0",
+          "publishedDate": "2026-12-02T15:18:41Z",
+          "supportedGames": [
+            "jak3"
+          ],
+          "assets": {
+            "windows": "https://github.com/whozghiar/jak3-mod-haven-city-new-dawn/releases/download/haven-city-new-dawn-v1.1.0/haven-city-new-dawn-textures-v1.0.0.zip",
+            "linux": "https://github.com/whozghiar/jak3-mod-haven-city-new-dawn/releases/download/haven-city-new-dawn-v1.1.0/haven-city-new-dawn-textures-v1.0.0.zip",
+            "jak3": "https://github.com/whozghiar/jak3-mod-haven-city-new-dawn/releases/download/haven-city-new-dawn-v1.1.0/haven-city-new-dawn-textures-v1.0.0.zip"
           }
         }
       ]

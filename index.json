@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "sourceName": "Whozghiar OpenGOAL Mods Hub",
-  "lastUpdated": "2026-12-08T21:00:00Z",
+  "lastUpdated": "2026-12-09T01:25:51Z",
   "mods": {
     "blue-krimzon-guard": {
       "displayName": "Blue Krimzon Guard",
@@ -34,8 +34,8 @@
           }
         }
       ],
-      "coverArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-blue-krimzon-guard/main/docs/img/mod/mod_cover.png",
-      "thumbnailArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-blue-krimzon-guard/main/docs/img/mod/mod_cover.png"
+      "coverArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-blue-krimzon-guard/main/docs/img/mod/mod_cover_youtube.png",
+      "thumbnailArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-blue-krimzon-guard/main/docs/img/mod/mod_cover_opengoal.png"
     },
     "dark-jak-enhanced": {
       "displayName": "Dark Jak Enhanced",
@@ -68,8 +68,8 @@
           }
         }
       ],
-      "coverArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-dark-jak-enhanced/main/docs/img/mod/mod_cover.png",
-      "thumbnailArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-dark-jak-enhanced/main/docs/img/mod/mod_cover.png"
+      "coverArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-dark-jak-enhanced/main/docs/img/mod/mod_cover_youtube.png",
+      "thumbnailArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-dark-jak-enhanced/main/docs/img/mod/mod_cover_opengoal.png"
     },
     "haven-city-breath-of-peace": {
       "displayName": "Haven City Breath of Peace",
@@ -132,8 +132,8 @@
           }
         }
       ],
-      "coverArtUrl": "https://raw.githubusercontent.com/whozghiar/jak3-mod-haven-city-breath-of-peace/main/docs/img/mod/mod_cover.png",
-      "thumbnailArtUrl": "https://raw.githubusercontent.com/whozghiar/jak3-mod-haven-city-breath-of-peace/main/docs/img/mod/mod_cover.png"
+      "coverArtUrl": "https://raw.githubusercontent.com/whozghiar/jak3-mod-haven-city-breath-of-peace/main/docs/img/mod/mod_cover_youtube.png",
+      "thumbnailArtUrl": "https://raw.githubusercontent.com/whozghiar/jak3-mod-haven-city-breath-of-peace/main/docs/img/mod/mod_cover_opengoal.png"
     },
     "haven-city-new-dawn": {
       "displayName": "Haven City New Dawn",
@@ -196,8 +196,8 @@
           }
         }
       ],
-      "coverArtUrl": "https://raw.githubusercontent.com/whozghiar/jak3-mod-haven-city-new-dawn/main/docs/img/mod/mod_cover.png",
-      "thumbnailArtUrl": "https://raw.githubusercontent.com/whozghiar/jak3-mod-haven-city-new-dawn/main/docs/img/mod/mod_cover.png"
+      "coverArtUrl": "https://raw.githubusercontent.com/whozghiar/jak3-mod-haven-city-new-dawn/main/docs/img/mod/mod_cover_youtube.png",
+      "thumbnailArtUrl": "https://raw.githubusercontent.com/whozghiar/jak3-mod-haven-city-new-dawn/main/docs/img/mod/mod_cover_opengoal.png"
     },
     "peaceful-haven-city": {
       "displayName": "Haven City Peaceful",
@@ -230,8 +230,8 @@
           }
         }
       ],
-      "coverArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-peaceful-haven-city/main/docs/img/mod/mod_cover.png",
-      "thumbnailArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-peaceful-haven-city/main/docs/img/mod/mod_cover.png"
+      "coverArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-peaceful-haven-city/main/docs/img/mod/mod_cover_youtube.png",
+      "thumbnailArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-peaceful-haven-city/main/docs/img/mod/mod_cover_opengoal.png"
     },
     "haven-city-rebellion": {
       "displayName": "Haven City Rebellion",
@@ -279,8 +279,8 @@
           }
         }
       ],
-      "coverArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-haven-city-rebellion/main/docs/img/mod/mod_cover.png",
-      "thumbnailArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-haven-city-rebellion/main/docs/img/mod/mod_cover.png"
+      "coverArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-haven-city-rebellion/main/docs/img/mod/mod_cover_youtube.png",
+      "thumbnailArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-haven-city-rebellion/main/docs/img/mod/mod_cover_opengoal.png"
     },
     "jak3-jetBoard": {
       "displayName": "Jak 3 Jetboard",
@@ -313,8 +313,8 @@
           }
         }
       ],
-      "coverArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-jak3-jetBoard/main/docs/img/mod/mod_cover.png",
-      "thumbnailArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-jak3-jetBoard/main/docs/img/mod/mod_cover.png"
+      "coverArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-jak3-jetBoard/main/docs/img/mod/mod_cover_youtube.png",
+      "thumbnailArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-jak3-jetBoard/main/docs/img/mod/mod_cover_opengoal.png"
     },
     "multiplayer": {
       "displayName": "Jak 3 Multiplayer",
@@ -458,8 +458,8 @@
           }
         }
       ],
-      "coverArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-transport-ag-alert/main/docs/img/mod/mod_cover.png",
-      "thumbnailArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-transport-ag-alert/main/docs/img/mod/mod_cover.png"
+      "coverArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-transport-ag-alert/main/docs/img/mod/mod_cover_youtube.png",
+      "thumbnailArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-transport-ag-alert/main/docs/img/mod/mod_cover_opengoal.png"
     },
     "transport-ag-traffic": {
       "displayName": "KG-Transporter Traffic",
@@ -492,8 +492,8 @@
           }
         }
       ],
-      "coverArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-transport-ag-traffic/main/docs/img/mod/mod_cover.png",
-      "thumbnailArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-transport-ag-traffic/main/docs/img/mod/mod_cover.png"
+      "coverArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-transport-ag-traffic/main/docs/img/mod/mod_cover_youtube.png",
+      "thumbnailArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-transport-ag-traffic/main/docs/img/mod/mod_cover_opengoal.png"
     },
     "killable-yakow": {
       "displayName": "Killable Yakow",
@@ -526,8 +526,8 @@
           }
         }
       ],
-      "coverArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-killable-yakow/main/docs/img/mod/mod_cover.png",
-      "thumbnailArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-killable-yakow/main/docs/img/mod/mod_cover.png"
+      "coverArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-killable-yakow/main/docs/img/mod/mod_cover_youtube.png",
+      "thumbnailArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-killable-yakow/main/docs/img/mod/mod_cover_opengoal.png"
     },
     "paddywagon-traffic": {
       "displayName": "Paddy Wagon",
@@ -560,8 +560,8 @@
           }
         }
       ],
-      "coverArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-paddywagon-traffic/main/docs/img/mod/mod_cover.png",
-      "thumbnailArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-paddywagon-traffic/main/docs/img/mod/mod_cover.png"
+      "coverArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-paddywagon-traffic/main/docs/img/mod/mod_cover_youtube.png",
+      "thumbnailArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-paddywagon-traffic/main/docs/img/mod/mod_cover_opengoal.png"
     },
     "praxis-kg-invasion": {
       "displayName": "Praxis KG Invasion",
@@ -593,7 +593,9 @@
             "linux": "b65b34307b22c5c232425d457283243a0eaa072210c49bfdf5411c9d50948fc8"
           }
         }
-      ]
+      ],
+      "coverArtUrl": "https://raw.githubusercontent.com/whozghiar/jak3-mod-praxis-kg-invasion/main/docs/img/mod/mod_cover_youtube.png",
+      "thumbnailArtUrl": "https://raw.githubusercontent.com/whozghiar/jak3-mod-praxis-kg-invasion/main/docs/img/mod/mod_cover_opengoal.png"
     }
   },
   "texturePacks": {

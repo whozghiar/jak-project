@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "sourceName": "Whozghiar OpenGOAL Mods Hub",
-  "lastUpdated": "2026-12-10T01:39:18Z",
+  "lastUpdated": "2026-12-10T16:16:54Z",
   "mods": {
     "blue-krimzon-guard": {
       "displayName": "Blue Krimzon Guard",
@@ -150,6 +150,21 @@
       ],
       "websiteUrl": "https://github.com/whozghiar/jak3-mod-haven-city-new-dawn",
       "versions": [
+        {
+          "version": "1.1.1",
+          "publishedDate": "2026-12-10T16:15:32Z",
+          "supportedGames": [
+            "jak3"
+          ],
+          "assets": {
+            "windows": "https://github.com/whozghiar/jak3-mod-haven-city-new-dawn/releases/download/haven-city-new-dawn-v1.1.1/windows-haven-city-new-dawn-v1.1.1.zip",
+            "linux": "https://github.com/whozghiar/jak3-mod-haven-city-new-dawn/releases/download/haven-city-new-dawn-v1.1.1/linux-haven-city-new-dawn-v1.1.1.zip"
+          },
+          "checksums": {
+            "windows": "f96da3c6ed5c02c779df8977e828face5ad31d8bded052437b9f6156ad32057e",
+            "linux": "e20997ce4850cfe176b33b6f3177cc595e382cd9f204e610b544bfe5972935ea"
+          }
+        },
         {
           "version": "1.1.0",
           "publishedDate": "2026-12-02T15:18:41Z",
@@ -395,6 +410,21 @@
       ],
       "websiteUrl": "https://github.com/whozghiar/jak3-mod-battlefront",
       "versions": [
+        {
+          "version": "1.1.1",
+          "publishedDate": "2026-12-10T16:13:14Z",
+          "supportedGames": [
+            "jak3"
+          ],
+          "assets": {
+            "windows": "https://github.com/whozghiar/jak3-mod-battlefront/releases/download/battlefront-v1.1.1/windows-battlefront-v1.1.1.zip",
+            "linux": "https://github.com/whozghiar/jak3-mod-battlefront/releases/download/battlefront-v1.1.1/linux-battlefront-v1.1.1.zip"
+          },
+          "checksums": {
+            "windows": "e1c917db29e4ab868270626664d6df8db9c902aa8cc33c051eee2c5d5fd0cd10",
+            "linux": "816e3c8dbf8d02e16ca90acdf88a7fb6d013a2c5b451ded031cb13f8d3d68346"
+          }
+        },
         {
           "version": "1.1.0",
           "publishedDate": "2026-12-08T16:28:55Z",
@@ -654,31 +684,31 @@
         "jak3"
       ],
       "websiteUrl": "https://github.com/whozghiar/jak3-mod-haven-city-new-dawn",
-      "coverArtUrl": "https://raw.githubusercontent.com/whozghiar/jak3-mod-haven-city-new-dawn/main/docs/img/mod/mod_cover.png",
-      "thumbnailArtUrl": "https://raw.githubusercontent.com/whozghiar/jak3-mod-haven-city-new-dawn/main/docs/img/mod/mod_cover.png",
+      "coverArtUrl": "https://raw.githubusercontent.com/whozghiar/jak3-mod-haven-city-new-dawn/main/docs/img/mod/mod_cover_opengoal.png",
+      "thumbnailArtUrl": "https://raw.githubusercontent.com/whozghiar/jak3-mod-haven-city-new-dawn/main/docs/img/mod/mod_cover_opengoal.png",
       "versions": [
         {
           "version": "1.1.0",
-          "publishedDate": "2026-12-02T15:18:41Z",
+          "publishedDate": "2026-12-10T16:15:32Z",
           "supportedGames": [
             "jak3"
           ],
           "assets": {
-            "windows": "https://github.com/whozghiar/jak3-mod-haven-city-new-dawn/releases/download/haven-city-new-dawn-v1.1.0/haven-city-new-dawn-textures-v1.1.0.zip",
-            "linux": "https://github.com/whozghiar/jak3-mod-haven-city-new-dawn/releases/download/haven-city-new-dawn-v1.1.0/haven-city-new-dawn-textures-v1.1.0.zip",
-            "jak3": "https://github.com/whozghiar/jak3-mod-haven-city-new-dawn/releases/download/haven-city-new-dawn-v1.1.0/haven-city-new-dawn-textures-v1.1.0.zip"
+            "windows": "https://github.com/whozghiar/jak3-mod-haven-city-new-dawn/releases/download/haven-city-new-dawn-v1.1.1/haven-city-new-dawn-textures-v1.1.0.zip",
+            "linux": "https://github.com/whozghiar/jak3-mod-haven-city-new-dawn/releases/download/haven-city-new-dawn-v1.1.1/haven-city-new-dawn-textures-v1.1.0.zip",
+            "jak3": "https://github.com/whozghiar/jak3-mod-haven-city-new-dawn/releases/download/haven-city-new-dawn-v1.1.1/haven-city-new-dawn-textures-v1.1.0.zip"
           }
         },
         {
           "version": "1.0.0",
-          "publishedDate": "2026-12-02T15:18:41Z",
+          "publishedDate": "2026-12-10T16:15:32Z",
           "supportedGames": [
             "jak3"
           ],
           "assets": {
-            "windows": "https://github.com/whozghiar/jak3-mod-haven-city-new-dawn/releases/download/haven-city-new-dawn-v1.1.0/haven-city-new-dawn-textures-v1.0.0.zip",
-            "linux": "https://github.com/whozghiar/jak3-mod-haven-city-new-dawn/releases/download/haven-city-new-dawn-v1.1.0/haven-city-new-dawn-textures-v1.0.0.zip",
-            "jak3": "https://github.com/whozghiar/jak3-mod-haven-city-new-dawn/releases/download/haven-city-new-dawn-v1.1.0/haven-city-new-dawn-textures-v1.0.0.zip"
+            "windows": "https://github.com/whozghiar/jak3-mod-haven-city-new-dawn/releases/download/haven-city-new-dawn-v1.1.1/haven-city-new-dawn-textures-v1.0.0.zip",
+            "linux": "https://github.com/whozghiar/jak3-mod-haven-city-new-dawn/releases/download/haven-city-new-dawn-v1.1.1/haven-city-new-dawn-textures-v1.0.0.zip",
+            "jak3": "https://github.com/whozghiar/jak3-mod-haven-city-new-dawn/releases/download/haven-city-new-dawn-v1.1.1/haven-city-new-dawn-textures-v1.0.0.zip"
           }
         }
       ]

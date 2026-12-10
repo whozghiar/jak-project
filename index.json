@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "sourceName": "Whozghiar OpenGOAL Mods Hub",
-  "lastUpdated": "2026-12-09T01:25:51Z",
+  "lastUpdated": "2026-12-10T01:39:18Z",
   "mods": {
     "blue-krimzon-guard": {
       "displayName": "Blue Krimzon Guard",
@@ -376,7 +376,9 @@
             "linux": "d810f7a3e98f551263deb3e951a5dd2b833e8aab9c358de5981548fa8ec9e3a2"
           }
         }
-      ]
+      ],
+      "coverArtUrl": "https://raw.githubusercontent.com/whozghiar/jak3-multiplayer/main/docs/img/mod/mod_cover_youtube.png",
+      "thumbnailArtUrl": "https://raw.githubusercontent.com/whozghiar/jak3-multiplayer/main/docs/img/mod/mod_cover_opengoal.png"
     },
     "battlefront": {
       "displayName": "Jak 3: Battlefront",
@@ -429,7 +431,7 @@
     },
     "transport-ag-alert": {
       "displayName": "KG-Transporter Alert",
-      "description": "While Haven City is on alert (level ≥ 1), a Crimson Guard Troop Transport (`transport-ag`, the retail drop-ship) descends near the player roughly **once per minute**, deploys a squad of Crimson Guards, and departs. It is a scripted reinforcement actor tied to the city alert system.",
+      "description": "When Jak alerts the Krimzon Guard, the troop transport descends near the player and deploys guard units to eliminate Jak. Spawn rate: one per minute.",
       "authors": [
         "whozghiar"
       ],

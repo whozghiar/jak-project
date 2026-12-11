@@ -160,9 +160,9 @@ task repl         # terminal 2: then (mi) after each edit to hot-reload
 | `task build-release-game` | After a change to `game/`, `goalc/` or `common/` C++. |
 | `task build-release-decomp`, then `task extract` | After a change to `decompiler/` or `decompiler/config/`. |
 
-Two traps when testing: a cold boot loads save slot 1, and toggled cheats and settings persist
-in `%APPDATA%/OpenGOAL/<game>/settings/pc-settings.gc`. Both are shared by every mod you switch
-to.
+Two traps when testing: a cold boot loads no save (a debug boot starts with no story progress;
+load yours with Load Game in the START menu), and toggled cheats and settings persist in
+`%APPDATA%/OpenGOAL/<game>/settings/pc-settings.gc`, shared by every mod you switch to.
 
 After each big feature, smoke test it in game: a scenario file drives the game and prints its
 results (`scripts/modding/smoke_test.py`, scenario template

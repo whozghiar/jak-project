@@ -624,55 +624,6 @@
       ],
       "coverArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-paddywagon-traffic/main/docs/img/mod/mod_cover_youtube.png",
       "thumbnailArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-paddywagon-traffic/main/docs/img/mod/mod_cover_opengoal.png"
-    },
-    "praxis-kg-invasion": {
-      "displayName": "Praxis KG Invasion",
-      "description": "Jak 2's Krimzon Guard invades Jak 3's Haven City and fights the Freedom League street by street.",
-      "authors": [
-        "whozghiar"
-      ],
-      "tags": [
-        "gameplay",
-        "custom-engine"
-      ],
-      "supportedGames": [
-        "jak3"
-      ],
-      "websiteUrl": "https://github.com/whozghiar/jak3-mod-praxis-kg-invasion",
-      "versions": [
-        {
-          "version": "1.0.1",
-          "publishedDate": "2026-12-10T17:19:43Z",
-          "supportedGames": [
-            "jak3"
-          ],
-          "assets": {
-            "windows": "https://github.com/whozghiar/jak3-mod-praxis-kg-invasion/releases/download/praxis-kg-invasion-v1.0.1/windows-praxis-kg-invasion-v1.0.1.zip",
-            "linux": "https://github.com/whozghiar/jak3-mod-praxis-kg-invasion/releases/download/praxis-kg-invasion-v1.0.1/linux-praxis-kg-invasion-v1.0.1.zip"
-          },
-          "checksums": {
-            "windows": "af3a84034f28ae4dcd3cba716903541e23cf6ce6601ce031183ccd3b1bd59c06",
-            "linux": "fa7804b1a0e17ab4bda19330b965d4c5398001bc234d7354030163eefdb5fa1c"
-          }
-        },
-        {
-          "version": "1.0.0",
-          "publishedDate": "2026-12-02T15:23:57Z",
-          "supportedGames": [
-            "jak3"
-          ],
-          "assets": {
-            "windows": "https://github.com/whozghiar/jak3-mod-praxis-kg-invasion/releases/download/praxis-kg-invasion-v1.0.0/windows-praxis-kg-invasion-v1.0.0.zip",
-            "linux": "https://github.com/whozghiar/jak3-mod-praxis-kg-invasion/releases/download/praxis-kg-invasion-v1.0.0/linux-praxis-kg-invasion-v1.0.0.zip"
-          },
-          "checksums": {
-            "windows": "4ef3b5b7075af26f083dceb8357118bb23f621340a746db83fa15eaea0213083",
-            "linux": "b65b34307b22c5c232425d457283243a0eaa072210c49bfdf5411c9d50948fc8"
-          }
-        }
-      ],
-      "coverArtUrl": "https://raw.githubusercontent.com/whozghiar/jak3-mod-praxis-kg-invasion/main/docs/img/mod/mod_cover_youtube.png",
-      "thumbnailArtUrl": "https://raw.githubusercontent.com/whozghiar/jak3-mod-praxis-kg-invasion/main/docs/img/mod/mod_cover_opengoal.png"
     }
   },
   "texturePacks": {
